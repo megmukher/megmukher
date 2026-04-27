@@ -2,6 +2,6 @@
 data/
 _pycashe_
 data\raw\reviews.csv
-
+.env
 
 data/raw/reviews.csv
