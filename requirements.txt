@@ -1,0 +1,9 @@
+pandas
+spacy
+groq
+python-dotenv
+matplotlib
+scikit-learn
+kagglehub
+plotly
+nbformat
